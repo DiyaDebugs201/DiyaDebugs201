@@ -39,4 +39,4 @@ A **full-stack task management application** designed to help users organize and
 
 ## 🔗 Connect
 
-[LinkedIn](linkedin.com/diya-dinesh-c) 
+[LinkedIn](https://www.linkedin.com/in/diya-dinesh-c)
