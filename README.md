@@ -12,23 +12,25 @@
 
 ##  Projects
 
-### Crowdsourced Travel Itinerary
+### Travel Itinerary Planner
 
 A **MERN-stack web application** developed during my internship that allows users to collaboratively create and manage travel itineraries.
 
 **Tech:** React • Node.js • Express.js • MongoDB
 
-### Helmet Detection
-
-A **computer vision project** focused on detecting whether riders are wearing helmets using an object detection approach.
-
-**Tech:** Python • Computer Vision • YOLO
 
 ### TaskHive
 
 A **full-stack task management application** designed to help users organize and manage their tasks through a web interface.
 
 **Tech:** React • Node.js • Express.js • MongoDB
+
+
+### Helmet Detection
+
+A **computer vision project** focused on detecting whether riders are wearing helmets using an object detection approach.
+
+**Tech:** Python • Computer Vision • YOLO
 
 ##  Currently Learning
 
@@ -38,4 +40,5 @@ A **full-stack task management application** designed to help users organize and
 * Software Development fundamentals
 
 ## 🔗 Connect
+
 
